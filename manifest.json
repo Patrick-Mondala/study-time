@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Study Time",
+  "version": "1.0.0",
+  "description": "Whitelist-only study sessions. Timed or manual. Simple accountability, not parental control.",
+  "permissions": ["storage", "declarativeNetRequest", "tabs", "alarms"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Study Time"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
